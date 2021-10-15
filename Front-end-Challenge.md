@@ -5,6 +5,14 @@ The front-end challenge is about the development of a design system for Endava. 
 ## Resources
 
 ## First week: Environment setup
+When you enter as developer in a project you have two types of projects: start a project from scratch, or, start to work on a legacy project. Most of the time you will be face the second case. For legacy project you always will have to setup the project in your local environment, and we want to execute this step in the challenge.
+
+So the first step of this challenge will download the next projects:
+
+* [e-toast-ds](https://github.com/bod-endava/e-toast-ds)
+* [e-toast-react](https://github.com/bod-endava/e-toast-react)
+
+And read the follow the instructions of the README.md files.
 
 ### Goals
 * Get the `sandbox` running in your local environment
