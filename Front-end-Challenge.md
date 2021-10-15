@@ -20,7 +20,7 @@ And read the follow the instructions of the README.md files.
 * Get the `e-toast-react` running in your local environment
 
 ## Second week: Develop your CSS and test them in the sandbox
-The core in the architecture of `e-toast` is `css`. So given a design you will start to implement the styles to create an atom for the design system. Please, review the folder structure of the [css project](https://github.com/bod-endava/e-toast-ds/tree/develop/packages/css) and add your atom to the project. Currently some atoms are created, you can use them as reference. For check your result, please add your component in the sandbox project.
+The core in the architecture of `e-toast` is `css`. So given a design you will start to implement the styles to create an atom for the design system. Please, review the folder structure of the [css project](https://github.com/bod-endava/e-toast-ds/tree/develop/packages/css) and add your atom to the project. Currently the project have some atoms already created, you can use them as reference. For check your result, please add a component in the sandbox project. This component should consume the styles that you created previously.
 
 ### Goals
 * Get your own component available in the `sandbox` project.
