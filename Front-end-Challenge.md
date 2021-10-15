@@ -26,6 +26,7 @@ The core in the architecture of `e-toast` is `css`. So given a design you will s
 * Get your own component available in the `sandbox` project.
 
 ## Third week: Document your CSS
+We have all been there, searching for a new pattern, UI element, or method. You remember seeing it before somewhere but can't quite remember where, or you've got a great idea that you can't quite realize, or you want to try out a new library. When the documentation doesn't live up to the software it's based on, it drags the whole product down. So, you will documented your atom following the guides specified in the [css-doc-page project](https://github.com/bod-endava/e-toast-ds/tree/develop/packages/css-doc-page). Our big recommendation is left a preview of the component in the doc.
 
 ### Goals
 * Get the documentation of your own component in the `css-doc-page` project.
