@@ -4,6 +4,6 @@
 
 ## Second week: Develop your CSS and test them in the sandbox
 
-## Third Week: Document your CSS
+## Third week: Document your CSS
 
-## Fourth Week: Develop your React/Vue/Angular component
+## Fourth week: Develop your React/Vue/Angular component
