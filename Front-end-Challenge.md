@@ -17,6 +17,7 @@ And read the follow the instructions of the README.md files.
 ### Goals
 * Get the `sandbox` running in your local environment
 * Get the `css-doc-page` running (a.k.a tostaditas) in your local environment
+* Get the `e-toast-react` running in your local environment
 
 ## Second week: Develop your CSS and test them in the sandbox
 
