@@ -6,10 +6,27 @@ The front-end challenge is about the development of a design system for Endava. 
 
 ## First week: Environment setup
 
+### Goals
+* Get the `sandbox` running in your local environment
+* Get the `css-doc-page` running (a.k.a tostaditas) in your local environment
+
 ## Second week: Develop your CSS and test them in the sandbox
+
+### Goals
+* Get your own component available in the `sandbox` project.
 
 ## Third week: Document your CSS
 
+### Goals
+* Get the documentation of your own component in the `css-doc-page` project.
+
 ## Fourth week: Develop your React/Vue/Angular component
 
-## Fifth week: An use case with your component
+### Goals
+* Get your own component available in the `es-toast-react` or `e-toast-vue` or `e-toast-angular` project.
+
+
+## Fifth week: Use case with your component
+
+### Goals
+* Create a demo using your component
