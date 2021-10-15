@@ -1,6 +1,6 @@
 # Front-end Challenge
 
-The front-end challenge is about the development of a design system for Endava. A design system is the single source of truth which groups all the elements that will allow the teams to design, realize and develop a product. The main goal of this challenge is recognize the importance of the benefits that offer a design system while your get familiar with the different dynamics that you will face in any software project.
+The front-end challenge is about the development of a design system for Endava (a.k.a e-toast). A design system is the single source of truth which groups all the elements that will allow the teams to design, realize and develop a product. The main goal of this challenge is recognize the importance of the benefits that offer a design system while your get familiar with the different dynamics that you will face in any software project.
 
 ## Resources
 
@@ -20,6 +20,7 @@ And read the follow the instructions of the README.md files.
 * Get the `e-toast-react` running in your local environment
 
 ## Second week: Develop your CSS and test them in the sandbox
+The core in the architecture of `e-toast` is `css`. So given a design you will start to implement the styles to create an atom for the design system. Please, review the folder structure of the [css project](https://github.com/bod-endava/e-toast-ds/tree/develop/packages/css) and add your atom to the project. Currently some atoms are created, you can use them as reference. For check your result, please add your component in the sandbox project.
 
 ### Goals
 * Get your own component available in the `sandbox` project.
