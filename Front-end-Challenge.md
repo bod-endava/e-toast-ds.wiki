@@ -3,6 +3,8 @@
 The front-end challenge is about the development of a design system for Endava (a.k.a e-toast). A design system is the single source of truth which groups all the elements that will allow the teams to design, realize and develop a product. The main goal of this challenge is recognize the importance of the benefits that offer a design system while your get familiar with the different dynamics that you will face in any software project.
 
 ## Resources
+- [e-toast components state](https://endava-my.sharepoint.com/:x:/p/sergio_benitez/EVH929tszLpJrs0KVDp8kVUBE0W89v_ewnXTKA371iw1Lg?e=akRLRm)
+- [Figma designs](https://www.figma.com/file/pE9M8v1JeYF2j7LGHRAaea/Library-Endava?node-id=0%3A1)
 
 ## First week: Environment setup
 When you enter as developer in a project you have two types of projects: start a project from scratch, or, start to work on a legacy project. Most of the time you will be face the second case. For legacy project you always will have to setup the project in your local environment, and we want to execute this step in the challenge.
