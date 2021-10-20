@@ -22,7 +22,7 @@ And read the follow the instructions of the README.md files.
 ## Second week: Develop your CSS and test them in the sandbox
 The core in the architecture of `e-toast` is `css`. So given a design you will start to implement the styles to create an atom for the design system. Please, review the folder structure of the [css project](https://github.com/bod-endava/e-toast-ds/tree/develop/packages/css) and add your atom to the project. Currently the project have some atoms already created, you can use them as reference. For check your result, please add a component in the sandbox project. This component should consume the styles that you created previously.
 
-### Goals
+### Goal
 * Get your own component available in the `sandbox` project.
 
 ## Third week: Document your CSS
@@ -38,11 +38,11 @@ They can be used almost interchangeably to build front-end applications, but the
 
 For this challenge we encourage you to create a web component using the technology you are least comfortable with. For each project we are using storybook to document the web component. So go ahead and make your choice.
 
-### Goals
+### Goal
 * Get your own component available in the `es-toast-react` or `e-toast-vue` or `e-toast-angular` project.
 
 ## Fifth week: Use case with your component
 It's time to use your component. The last step of the challenge is create a demo (e.g. a login, a menu or a form) using the component you create. We invite you to make a composition with the another components that are part of the library.
 
-### Goals
+### Goal
 * Create a demo using your component
