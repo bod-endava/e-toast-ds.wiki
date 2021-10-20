@@ -32,12 +32,17 @@ We have all been there, searching for a new pattern, UI element, or method. You 
 * Get the documentation of your own component in the `css-doc-page` project.
 
 ## Fourth week: Develop your React/Vue/Angular component
+There are three library/frameworks for building web applications that every frontend developer has heard about: React, Vue.js, and Angular. React is a UI library, Angular is a fully-fledged front-end framework, while Vue.js is a progressive framework.
+
+They can be used almost interchangeably to build front-end applications, but they’re not 100 percent the same, so it makes sense to compare them and understand their differences. Each framework is component-based and allows the rapid creation of UI features.
+
+For this challenge we encourage you to create a web component using the technology you are least comfortable with. For each project we are using storybook to document the web component. So go ahead and make your choice.
 
 ### Goals
 * Get your own component available in the `es-toast-react` or `e-toast-vue` or `e-toast-angular` project.
 
-
 ## Fifth week: Use case with your component
+It's time to use your component. The last step of the challenge is create a demo (e.g. a login, a menu or a form) using the component you create. We invite you to make a composition with the another components that are part of the library.
 
 ### Goals
 * Create a demo using your component
