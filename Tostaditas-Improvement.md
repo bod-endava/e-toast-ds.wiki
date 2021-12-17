@@ -1,0 +1,12 @@
+## TODO
+- [ ] Use semantic tags in the README.md files
+- [ ] Explain the git branching
+- [ ] Add a change log
+- [ ] Add release steps
+- [ ] Explain the repo with the use cases
+- [ ] Highlight the Node setup
+- [ ] Add the main goal of e-toast (internal projects, accounts project)
+- [ ] Consolidate tostaditas as main documentation
+- [ ] Offer a documentation without technical knowledge
+- [ ] Define ESLint properties
+- [ ] CD/CI setup (Github Actions and Circle CI)
