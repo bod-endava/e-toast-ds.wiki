@@ -1,9 +1,8 @@
-# Front-end Challenge
-
 The front-end challenge is about the development of a design system for Endava (a.k.a e-toast). A design system is the single source of truth which groups all the elements that will allow the teams to design, realize and develop a product. The main goal of this challenge is recognize the importance of the benefits that offer a design system while your get familiar with the different dynamics that you will face in any software project.
 
 ## Resources
-- [e-toast components state](https://endava-my.sharepoint.com/:x:/p/sergio_benitez/EVH929tszLpJrs0KVDp8kVUBE0W89v_ewnXTKA371iw1Lg?e=akRLRm)
+- [e-toast dev-week 2021 overview](https://endava-my.sharepoint.com/personal/edith_chaparro_endava_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fedith%5Fchaparro%5Fendava%5Fcom%2FDocuments%2FRecordings%2FDevWeek%20Recordings%2FDevweek%20%2D%20E%2DTOAST%5F%20A%20design%20system%20for%20Endava%2D20211123%5F105948%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fedith%5Fchaparro%5Fendava%5Fcom%2FDocuments%2FRecordings%2FDevWeek%20Recordings&ct=1639759368545&or=Teams%2DHL)
+- [e-toast components state excel](https://endava-my.sharepoint.com/:x:/p/sergio_benitez/EVH929tszLpJrs0KVDp8kVUBE0W89v_ewnXTKA371iw1Lg?e=akRLRm)
 - [Figma designs](https://www.figma.com/file/pE9M8v1JeYF2j7LGHRAaea/Library-Endava?node-id=0%3A1)
 
 ## First task: Environment setup
