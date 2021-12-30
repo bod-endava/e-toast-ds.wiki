@@ -52,8 +52,20 @@ export default ComponentNameDocs;
 
 - `packages/css-doc-page/src/views/index.js`
 - `packages/css-doc-page/src/views/componentNameDocs/index.js`
+5. Add the path of the new component in `packages/css-doc-page/src/containers/sidebar/Sidebar.jsx`
 
-5. Add the path of the new component in `packages/css-doc-page/src/App.jsx`.
+```javascript
+ childrenList={[
+  { label: 'Overview', url: '/ComponentOverview' },
+  { label: 'Buttons', url: '/Buttons' },
+  { label: 'Checkbox', url: '/Checkbox' },
+  { label: 'Text Field', url: '' },
+  { label: 'Toggle', url: '' },
+  { label: 'NewComponent', url: 'NewComponent' }
+]}
+```
+
+6. Add the path of the new component in `packages/css-doc-page/src/App.jsx`.
 
 ```javascript
 import ComponentNameDocs from './views/componentNameDocs';
