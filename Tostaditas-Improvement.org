@@ -71,7 +71,7 @@ export default ComponentNameDocs;
 ]}
 ```
 
-6. Add the path of the new component in `packages/css-doc-page/src/App.jsx`.
+6 - Add the path of the new component in `packages/css-doc-page/src/App.jsx`.
 
 
 ```javascript
