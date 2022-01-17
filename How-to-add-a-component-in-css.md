@@ -4,7 +4,9 @@ Note: the word `yourcomponent` is a placeholder. Please override it with the nam
 ***
 
 1- Create the folder `packages/css/src/atoms/yourcomponent`.
-2- Create the file `packages/css/src/atoms/avatar/_index.scss` and add your respective styles
+
+2- Create the file `packages/css/src/atoms/avatar/_index.scss` and add your respective styles.
+
 3- Includes the component path in the next file `packages/css/src/etoast.scss`:
 
 ```javascript
@@ -30,4 +32,7 @@ yourcomponent: default
 ```
 
 5- Add the styles of your component in the default theme adding change in the `packages/css/src/themes/default/avatar/index.scss` file.
+
 6- Compile you change running the command `npm run build:css` in a terminal located in the `e-toast-ds` path
+
+Check this [PR#53](https://github.com/bod-endava/e-toast-ds/pull/53) as reference
