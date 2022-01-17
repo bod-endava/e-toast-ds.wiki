@@ -1,4 +1,4 @@
-## Test Quickly Tour CSS component
+## Test Quickly Your CSS component
 
 It is mandatory have the style components in the `packages/css` project to reflect the changes in the sandbox
 
