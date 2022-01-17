@@ -1,4 +1,4 @@
-** Pending Tasks
+## Pending Tasks
 - [ ] Use semantic tags in the README.md files
 - [ ] Explain the git branching
 - [ ] Add a change log
@@ -11,7 +11,7 @@
 - [ ] Define ESLint properties
 - [ ] CD/CI setup (Github Actions and Circle CI)
 
-** Creating Component Documentation
+## Creating Component Documentation
 
 The next steps are a guide to create a documentation of a component in Tostaditas.
 
