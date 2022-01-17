@@ -21,4 +21,4 @@ const YourComponent = ({ content }) => {
  </section>
 ```
 
-Check the last part next [PR#53](https://github.com/bod-endava/e-toast-ds/pull/53) as reference
+Check the last part of [PR#53](https://github.com/bod-endava/e-toast-ds/pull/53) as reference
