@@ -15,8 +15,10 @@
 
 The next steps are a guide to create a documentation of a component in Tostaditas.
 
-1 - Add the markdown file in the next folder: `packages/css-doc-page/src/assets/markdown/componentname/default.md`
-2 - Create a folder in `packages/css-doc-page/src/views/componentNameDocs`
+1 - Add the markdown file in the next folder: `packages/css-doc-page/src/assets/markdown/componentname/default.md`.
+
+2 - Create a folder in `packages/css-doc-page/src/views/componentNameDocs`.
+
 3 - Create a file with the name `ComponentNameDocs.jsx` in the new folder with the next strcuture:
 
 ```javascript
@@ -48,11 +50,15 @@ const ComponentNameDocs = () => {
 
 export default ComponentNameDocs;
 ```
+
 4 - Add the new component in the index files:
+
 
 - `packages/css-doc-page/src/views/index.js`
 - `packages/css-doc-page/src/views/componentNameDocs/index.js`
+
 5 - Add the path of the new component in `packages/css-doc-page/src/containers/sidebar/Sidebar.jsx`
+
 
 ```javascript
  childrenList={[
@@ -66,6 +72,7 @@ export default ComponentNameDocs;
 ```
 
 6. Add the path of the new component in `packages/css-doc-page/src/App.jsx`.
+
 
 ```javascript
 import ComponentNameDocs from './views/componentNameDocs';
