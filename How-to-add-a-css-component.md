@@ -1,4 +1,4 @@
-## Step by Step Guide
+## Creating Your CSS Component
 
 Note: the word `yourcomponent` is a placeholder. Please override it with the name of your respective component:
 ***
